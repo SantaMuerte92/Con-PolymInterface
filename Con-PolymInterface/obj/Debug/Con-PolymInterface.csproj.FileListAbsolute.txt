@@ -1,0 +1,7 @@
+C:\Users\FIA\Projekte\Con-PolymInterface\Con-PolymInterface\bin\Debug\Con-PolymInterface.exe.config
+C:\Users\FIA\Projekte\Con-PolymInterface\Con-PolymInterface\bin\Debug\Con-PolymInterface.exe
+C:\Users\FIA\Projekte\Con-PolymInterface\Con-PolymInterface\bin\Debug\Con-PolymInterface.pdb
+C:\Users\FIA\Projekte\Con-PolymInterface\Con-PolymInterface\obj\Debug\Con-PolymInterface.csproj.AssemblyReference.cache
+C:\Users\FIA\Projekte\Con-PolymInterface\Con-PolymInterface\obj\Debug\Con-PolymInterface.csproj.CoreCompileInputs.cache
+C:\Users\FIA\Projekte\Con-PolymInterface\Con-PolymInterface\obj\Debug\Con-PolymInterface.exe
+C:\Users\FIA\Projekte\Con-PolymInterface\Con-PolymInterface\obj\Debug\Con-PolymInterface.pdb
